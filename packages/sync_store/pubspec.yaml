@@ -15,7 +15,7 @@ dependencies:
     path: ../core
   supabase_flutter: ^2.8.2
   purchases_flutter: ^8.4.0
-  http: ^1.2.2
+  http: ^1.7.0
 
 dev_dependencies:
   flutter_test:
