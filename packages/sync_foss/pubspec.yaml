@@ -13,7 +13,7 @@ dependencies:
     sdk: flutter
   unravel_core:
     path: ../core
-  http: ^1.2.2
+  http: ^1.7.0
 
 dev_dependencies:
   flutter_test:
